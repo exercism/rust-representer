@@ -1,4 +1,4 @@
-FROM rust:1.99.1-slim-trixie AS base
+FROM rust:1.101.0-slim-trixie AS base
 
 # Setup build environment
 RUN apt-get update && \
